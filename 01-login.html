@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        main{
+            display: flex;
+            flex: 1;
+        }
+        h2 {
+            text-align: center;
+        }
+
+        form {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 15px;
+            box-shadow: 5px 5px 10px black;
+        }
+
+        label,
+        input {
+            display: block;
+            border: none;
+            padding: 15px;
+            margin: 0px auto;
+        }
+
+        input[type=text] {
+            width: 80%;
+            background-color: #f2f2f2;
+        }
+
+        .cta {
+            width: 500Px;
+            padding: 15px;
+            /* height: 40px; */
+            margin: 30px auto;
+            border: none;
+
+        }
+
+        .cta:hover {
+            box-shadow: 5px 5px 10px black;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <section>
+            <h2>Login Page</h2>
+            <form action="#">
+
+                <label for="uname">User Name</label>
+                <input type="text" name="uname" class="text" placeholder="Olease enter Your User Name">
+
+                <label for="psw">Password</label>
+                <input type="password" name="psw" class="text" placeholder="Please Enter Your Password">
+                <input type="checkbox" name="Remmemberme" id=" " checked> <span>Remmember Me</span>
+                <input type="submit" value="login" class="cta">
+                <a href="register.html">Register</a>
+
+            </form>
+        </section>
+        <section>
+            <img src="signup-page-example-bootstrap-helpdesk.png.webp" alt="" width="100%">
+        </section>
+    </main>
+
+</body>
+
+</html>
